@@ -1,3 +1,8 @@
+# THERE IS NO NEED TO DO THIS IN NEWER VERSIONS OF THE SCRIPT
+
+
+
+
 ~~# How to stop lunar from bugging you to "UNINSTALL SOLAR TWEAKS" when you are not using it.~~
 ~~### -> First login to your router's admin panel.~~
 ~~### -> Find Parental Controls (or) Blacklisted URLS (or) something similar.~~
